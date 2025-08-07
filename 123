@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رزومه مهدی عرفانیان - تم مشکی</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+        body {
+            font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+            background: linear-gradient(135deg, #181c24 0%, #232946 100%);
+            margin: 0;
+            padding: 0;
+            color: #f4f4f4;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 850px;
+            margin: 48px auto;
+            background: rgba(30, 32, 40, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px #0008;
+            padding: 40px 28px;
+            backdrop-filter: blur(2px);
+        }
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            margin-bottom: 36px;
+        }
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffb400;
+            box-shadow: 0 0 24px #ffb40044;
+            background: #232946;
+        }
+        h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.4rem;
+            color: #ffb400;
+            letter-spacing: 1px;
+        }
+        h2 {
+            color: #ffb400;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+        .skill {
+            background: linear-gradient(90deg, #232946 60%, #ffb40033 100%);
+            color: #ffb400;
+            padding: 7px 22px;
+            border-radius: 22px;
+            font-size: 1rem;
+            box-shadow: 0 2px 8px #0003;
+            transition: background 0.3s;
+        }
+        .skill:hover {
+            background: linear-gradient(90deg, #ffb400 60%, #232946 100%);
+            color: #232946;
+        }
+        .section {
+            margin-bottom: 28px;
+        }
+        .contact {
+            background: linear-gradient(90deg, #232946 60%, #ffb40033 100%);
+            padding: 18px;
+            border-radius: 14px;
+            margin-top: 36px;
+            color: #fff;
+            box-shadow: 0 2px 12px #0002;
+        }
+        ul {
+            padding-right: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: #ffb400;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        a:hover {
+            color: #fff;
+        }
+        @media (max-width: 650px) {
+            .container { padding: 10px; }
+            .profile { flex-direction: column; gap: 14px; }
+            .profile-img { width: 90px; height: 90px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=mehdi" alt="عکس پروفایل" class="profile-img">
+            <div>
+                <h1>مهدی عرفانیان</h1>
+                <div style="color:#fff;opacity:0.85;">کارشناس ارزیاب طرح‌های اقتصادی</div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>درباره من</h2>
+            <p>
+                کارشناس ارزیاب طرح‌های اقتصادی با تجربه در تحلیل و ارزیابی پروژه‌های اقتصادی، تهیه گزارش‌های مالی و ارائه راهکارهای بهبود بهره‌وری. علاقه‌مند به یادگیری و توسعه فردی.
+            </p>
+        </div>
+        <div class="section">
+            <h2>مهارت‌ها</h2>
+            <div class="skills">
+                <div class="skill">تحلیل اقتصادی</div>
+                <div class="skill">ارزیابی طرح‌های سرمایه‌گذاری</div>
+                <div class="skill">تهیه گزارش مالی</div>
+                <div class="skill">مدیریت پروژه</div>
+                <div class="skill">Excel پیشرفته</div>
+                <div class="skill">Comfar</div>
+                <div class="skill">آشنایی با نرم‌افزارهای آماری</div>
+            </div>
+        </div>
+        <div class="section">
+            <h2></h2>
+            <ul>
+                
+            </ul>
+        </div>
+        <div class="section">
+            <h2>سوابق تحصیلی</h2>
+            <ul>
+                <li>کارشناسی ارشد اقتصاد - دانشگاه فردوسی مشهد گرایش توسعه و برنامه ریزی اقتصادی  (1404-1407)</li>
+                <li>کارشناسی اقتصاد - دانشگاه دولتی بجنورد (1400-1404)</li>
+            </ul>
+        </div>
+        <div class="contact">
+            <h2>اطلاعات تماس</h2>
+            <div>ایمیل: <a href="mailto:mehdi.erfanian@email.com">dpmahdierfanian@email.com</a></div>
+            <div>09155983501</div>
+          </></div>
+        </div>
+    </div>
+</body>
+</html>
